@@ -1,0 +1,554 @@
+/* Admin User Setting Popup Styles */
+.admin-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.admin-popup-container {
+  background: white;
+  width: 420px;
+  max-width: 100%;
+  height: 440px;
+  max-height: 90vh;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header with Close button */
+.admin-popup-header {
+  padding: 12px 16px 8px;
+  text-align: center;
+  position: relative;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.admin-popup-header h2 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.admin-header-actions {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-popup-close {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #9ca3af;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.admin-popup-close:hover {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+/* User Profile Section */
+.admin-user-profile {
+  padding: 4px 14px 6px;
+  text-align: center;
+}
+
+.admin-user-avatar {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background: #2F7A3F;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.admin-user-avatar img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.admin-user-icon {
+  width: 18px !important;
+  height: 18px !important;
+  object-fit: contain !important;
+  filter: brightness(0) invert(1);
+}
+
+.admin-username {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 400;
+  color: #000000;
+}
+
+/* Action Buttons Container */
+.admin-action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 8px 16px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+/* Add Cashier Button Styles */
+.add-cashier-button {
+  width: 180px;
+  height: 35px;
+  border: 2px solid #DEE2E6;
+  border-radius: 6px;
+  background: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.add-cashier-button:hover {
+  background-color: #2F7A3F;
+  color: white;
+}
+
+.add-cashier-button:hover .add-cashier-icon {
+  filter: brightness(0) invert(1);
+}
+
+.add-cashier-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+/* Logout Button Styles */
+.logout-button {
+  width: 180px;
+  height: 35px;
+  border: 2px solid #DEE2E6;
+  border-radius: 6px;
+  background: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.logout-button:hover {
+  background-color: #dc2626;
+  color: white;
+} 
+
+.logout-button:hover .logout-icon {
+  filter: brightness(0) invert(1);
+} 
+
+.logout-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+/* Navigation Menu */
+.admin-nav-menu {
+  flex: 1;
+  padding: 0px 16px;
+}
+
+.admin-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  cursor: pointer;
+  border-bottom: 1px solid #f9fafb;
+}
+
+.admin-nav-item:hover {
+  background: #f9fafb;
+  margin: 0 -16px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.admin-nav-item:last-child {
+  border-bottom: none;
+}
+
+.admin-nav-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.admin-nav-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+  width: 100%;
+}
+
+.admin-nav-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.admin-nav-subtitle {
+  font-size: 11px;
+  color: #757575;
+  line-height: 1.2;
+}
+
+/* Responsive Design */
+/* 1440px - Large Desktop */
+@media (max-width: 1440px) {
+  .admin-popup-container {
+    width: 400px;
+    height: 420px;
+  }
+  
+  .admin-user-avatar {
+    width: 38px;
+    height: 38px;
+  }
+  
+  .admin-user-avatar img {
+    width: 17px;
+    height: 17px;
+  }
+  
+  .add-cashier-button,
+  .logout-button {
+    width: 170px;
+    height: 34px;
+  }
+}
+
+/* 1024px - Small Desktop/Tablet Landscape */
+@media (max-width: 1024px) {
+  .admin-popup-container {
+    width: 380px;
+    height: 410px;
+  }
+  
+  .admin-popup-header {
+    padding: 11px 15px 7px;
+  }
+  
+  .admin-user-profile {
+    padding: 3px 13px 5px;
+  }
+  
+  .admin-user-avatar {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .admin-action-buttons {
+    gap: 18px;
+    padding: 7px 15px;
+  }
+  
+  .add-cashier-button,
+  .logout-button {
+    width: 165px;
+    height: 33px;
+    font-size: 12.5px;
+  }
+  
+  .admin-nav-menu {
+    padding: 0 15px;
+  }
+}
+
+/* 900px - Tablet */
+@media (max-width: 900px) {
+  .admin-popup-container {
+    width: 360px;
+    height: 400px;
+  }
+  
+  .admin-popup-header h2 {
+    font-size: 13.5px;
+  }
+  
+  .admin-user-avatar {
+    width: 35px;
+    height: 35px;
+    margin-bottom: 9px;
+  }
+  
+  .admin-username {
+    font-size: 11.5px;
+  }
+  
+  .admin-action-buttons {
+    gap: 15px;
+  }
+  
+  .add-cashier-button,
+  .logout-button {
+    width: 160px;
+    height: 32px;
+    font-size: 12px;
+  }
+  
+  .admin-nav-title {
+    font-size: 12.5px;
+  }
+  
+  .admin-nav-subtitle {
+    font-size: 10.5px;
+  }
+}
+
+/* 768px - Tablet Portrait */
+@media (max-width: 768px) {
+  .admin-popup-container {
+    width: 340px;
+    height: 390px;
+  }
+  
+  .admin-popup-header {
+    padding: 10px 14px 6px;
+  }
+  
+  .admin-user-profile {
+    padding: 3px 12px 4px;
+  }
+  
+  .admin-user-avatar {
+    width: 34px;
+    height: 34px;
+    margin-bottom: 8px;
+  }
+  
+  .admin-user-avatar img {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .admin-username {
+    font-size: 11px;
+  }
+  
+  .admin-action-buttons {
+    gap: 12px;
+    padding: 6px 14px;
+  }
+  
+  .add-cashier-button,
+  .logout-button {
+    width: 155px;
+    height: 31px;
+    font-size: 11.5px;
+  }
+  
+  .add-cashier-icon,
+  .logout-icon {
+    width: 15px;
+    height: 15px;
+  }
+  
+  .admin-nav-menu {
+    padding: 0 14px;
+  }
+  
+  .admin-nav-item {
+    padding: 9px 0;
+  }
+  
+  .admin-nav-title {
+    font-size: 12px;
+  }
+  
+  .admin-nav-subtitle {
+    font-size: 10px;
+  }
+}
+
+/* 480px - Mobile Landscape */
+@media (max-width: 480px) {
+  .admin-popup-overlay {
+    padding: 12px;
+  }
+  
+  .admin-popup-container {
+    width: 320px;
+    height: 420px;
+  }
+  
+  .admin-popup-header h2 {
+    font-size: 13px;
+  }
+  
+  .admin-user-avatar {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .admin-user-avatar img {
+    width: 15px;
+    height: 15px;
+  }
+  
+  .admin-action-buttons {
+    flex-direction: column;
+    gap: 10px;
+    padding: 8px 12px;
+  }
+  
+  .add-cashier-button,
+  .logout-button {
+    width: 100%;
+    height: 32px;
+    font-size: 12px;
+  }
+  
+  .admin-nav-menu {
+    padding: 0 12px;
+  }
+  
+  .admin-nav-item {
+    padding: 8px 0;
+  }
+  
+  .admin-nav-item:hover {
+    margin: 0 -12px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  
+  .admin-nav-icon {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .admin-nav-title {
+    font-size: 11.5px;
+  }
+  
+  .admin-nav-subtitle {
+    font-size: 9.5px;
+  }
+}
+
+/* 360px - Mobile Portrait */
+@media (max-width: 360px) {
+  .admin-popup-overlay {
+    padding: 10px;
+  }
+  
+  .admin-popup-container {
+    width: 300px;
+    height: 370px;
+    max-height: 88vh;
+  }
+  
+  .admin-popup-header {
+    padding: 9px 12px 5px;
+  }
+  
+  .admin-popup-header h2 {
+    font-size: 12.5px;
+  }
+  
+  .admin-user-profile {
+    padding: 2px 10px 3px;
+  }
+  
+  .admin-user-avatar {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 7px;
+  }
+  
+  .admin-user-avatar img {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .admin-username {
+    font-size: 10.5px;
+  }
+  
+  .admin-action-buttons {
+    padding: 7px 10px;
+    gap: 8px;
+  }
+  
+  .add-cashier-button,
+  .logout-button {
+    height: 30px;
+    font-size: 11.5px;
+  }
+  
+  .add-cashier-icon,
+  .logout-icon {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .admin-nav-menu {
+    padding: 0 10px;
+  }
+  
+  .admin-nav-item {
+    padding: 7px 0;
+  }
+  
+  .admin-nav-item:hover {
+    margin: 0 -10px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  
+  .admin-nav-icon {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .admin-nav-title {
+    font-size: 11px;
+  }
+  
+  .admin-nav-subtitle {
+    font-size: 9px;
+    line-height: 1.1;
+  }
+}

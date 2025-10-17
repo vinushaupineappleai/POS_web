@@ -1,0 +1,546 @@
+/* Login.css - Responsive with fixed checkbox spacing */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #FFFFFF 0%, #F4F4F4 100%);
+  padding: 10px;
+  min-height: 100vh;
+}
+
+.login-card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 640px;
+  max-width: 90%;
+  height: auto;
+  min-height: 680px;
+  text-align: center;
+}
+
+.logo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 5px;
+  border-radius: 8px;
+}
+
+.brand-name {
+  font-size: 20px;
+  font-weight: 500;
+  color: #000000;
+  margin: 0;
+}
+
+.welcome-section {
+  margin-bottom: 25px;
+}
+
+.welcome-title {
+  font-size: 30px;
+  font-weight: 400;
+  color: #000000;
+  margin-bottom: 6px;
+}
+
+.welcome-subtitle {
+  font-size: 20px;
+  color: #000000;
+  opacity: 50%;
+  margin: 0;
+}
+
+.login-form {
+  margin-bottom: 25px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.input-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #BFBFBF;
+  margin-bottom: 5px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #2F7A3F;
+  box-shadow: 0 0 0 3px rgba(47, 122, 63, 0.5);
+}
+
+.input-field::placeholder {
+  color: #BFBFBF;
+}
+
+/* Error Styling */
+.input-field.error {
+  border-color: #e74c3c;
+  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+}
+
+.error-message {
+  display: block;
+  color: #e74c3c;
+  font-size: 12px;
+  margin-top: 5px;
+  text-align: left;
+}
+
+.password-input-wrapper {
+  position: relative;
+}
+
+.password-input {
+  padding-right: 45px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eye-icon {
+  width: 20px;
+  height: 20px;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+
+.password-toggle:hover .eye-icon {
+  opacity: 0.8;
+}
+
+.eye-closed {
+  filter: brightness(0.7);
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  padding-left: 25px;
+  color: #757575;
+  min-height: 20px;
+}
+
+.checkbox {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 18px;
+  width: 18px;
+  background-color: #fff;
+  border: 2px solid #ddd;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.checkbox-container:hover input~.checkmark {
+  border-color: #2F7A3F;
+}
+
+.checkbox-container input:checked~.checkmark {
+  background-color: #2F7A3F;
+  border-color: #2F7A3F;
+}
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.checkbox-container input:checked~.checkmark:after {
+  display: block;
+}
+
+.checkbox-container .checkmark:after {
+  left: 5px;
+  top: 2px;
+  width: 4px;
+  height: 8px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.remember-text {
+  margin-left: 0;
+}
+
+.forgot-password {
+  color: #2F7A3F;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.forgot-password:hover {
+  color: #245530;
+  text-decoration: underline;
+}
+
+.signin-btn-container {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.signin-btn-container .btn-process-order {
+  width: 100%;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  transition: background-color 0.3s ease, transform 0.2s ease !important;
+}
+
+.signin-btn-container .btn-process-order:hover {
+  background-color: #245530 !important;
+  transform: translateY(-1px) !important;
+}
+
+.signin-btn-container .btn-process-order:active {
+  transform: translateY(0) !important;
+}
+
+.divider {
+  position: relative;
+  margin: 15px 0;
+  text-align: center;
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #ddd;
+}
+
+.divider-text {
+  background-color: white;
+  padding: 0 15px;
+  color: #757575;
+  font-size: 14px;
+  position: relative;
+  z-index: 1;
+}
+
+.google-signin-btn {
+  width: 18%;
+  min-width: 120px;
+  padding: 8px;
+  background-color: white;
+  color: #000000;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 18px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.google-signin-btn:hover {
+  border-color: #ccc;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.google-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.signup-link {
+  font-size: 14px;
+  color: #757575;
+}
+
+.signup-text {
+  color: #2F7A3F;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  margin-left: 5px;
+}
+
+.signup-text:hover {
+  color: #2F7A3F;
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1440px) {
+  .login-card {
+    width: 600px;
+    padding: 28px;
+  }
+
+  .welcome-title {
+    font-size: 28px;
+  }
+
+  .welcome-subtitle {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .login-card {
+    width: 520px;
+    padding: 25px;
+  }
+
+  .logo {
+    width: 90px;
+    height: 90px;
+  }
+
+  .welcome-title {
+    font-size: 26px;
+  }
+
+  .welcome-subtitle {
+    font-size: 17px;
+  }
+
+  .google-signin-btn {
+    width: 22%;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .login-card {
+    width: 480px;
+    padding: 22px;
+  }
+
+  .logo {
+    width: 85px;
+    height: 85px;
+  }
+
+  .brand-name {
+    font-size: 18px;
+  }
+
+  .welcome-title {
+    font-size: 24px;
+  }
+
+  .welcome-subtitle {
+    font-size: 16px;
+  }
+
+  .google-signin-btn {
+    width: 25%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .login-container {
+    padding: 15px;
+  }
+
+  .login-card {
+    width: 420px;
+    padding: 20px;
+  }
+
+  .logo {
+    width: 80px;
+    height: 80px;
+  }
+
+  .welcome-title {
+    font-size: 22px;
+  }
+
+  .form-options {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  /* REMOVED the problematic margin-left for forgot-password */
+  .forgot-password {
+    margin-left: 0;
+    align-self: flex-start;
+  }
+
+  .google-signin-btn {
+    width: 30%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .login-card {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    min-height: 620px;
+  }
+
+  .logo {
+    width: 70px;
+    height: 70px;
+  }
+
+  .brand-name {
+    font-size: 16px;
+  }
+
+  .welcome-title {
+    font-size: 20px;
+  }
+
+  .welcome-subtitle {
+    font-size: 15px;
+  }
+
+  .input-field {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .form-options {
+    font-size: 13px;
+    gap: 10px;
+  }
+
+  .forgot-password {
+    font-size: 14px;
+  }
+
+  .google-signin-btn {
+    width: 40%;
+    font-size: 13px;
+  }
+
+  .signup-link {
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .login-card {
+    padding: 15px;
+  }
+
+  .logo {
+    width: 60px;
+    height: 60px;
+  }
+
+  .welcome-title {
+    font-size: 18px;
+  }
+
+  .welcome-subtitle {
+    font-size: 14px;
+  }
+
+  .input-label {
+    font-size: 13px;
+  }
+
+  .input-field {
+    padding: 8px 12px;
+  }
+
+  .form-options {
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .checkmark {
+    height: 16px;
+    width: 16px;
+  }
+
+  .checkbox-container .checkmark:after {
+    left: 4px;
+    top: 1px;
+    width: 3px;
+    height: 7px;
+  }
+
+  .forgot-password {
+    font-size: 13px;
+  }
+
+  .google-signin-btn {
+    width: 45%;
+    padding: 6px;
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  .google-icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .signup-link {
+    font-size: 12px;
+  }
+}
